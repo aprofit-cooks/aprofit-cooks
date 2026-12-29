@@ -1,6 +1,6 @@
 # Alec Profit
 
-I build AI products and study where agents break. I’m a senior at Stanford majoring in international relations and minoring in computer science.
+I build enterprise AI systems and research how agents learn from experience. I’m a senior at Stanford majoring in international relations and minoring in computer science.
 
 [Website](https://www.alecprofit.com/) · [Writing](https://alecprofit.substack.com/) · [Hugging Face](https://huggingface.co/alecprofitcooks) · [X](https://x.com/alecccprofit) · [LinkedIn](https://www.linkedin.com/in/alecprofit/) · [Email](mailto:aprofit@stanford.edu)
 
