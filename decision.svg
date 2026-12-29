@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 342" role="img" aria-labelledby="title">
+<title id="title">A $125 refund is automatic at a $150 limit and needs manager approval at a $100 limit. An expired purchase remains ineligible.</title>
+<rect width="1000" height="342" rx="18" fill="#101c26"/>
+<g font-family="Arial, sans-serif" fill="#eff6f8">
+<g font-family="monospace" font-size="15" letter-spacing="2" fill="#93e5ca">
+<text x="40" y="45">POLICY REPLAY</text>
+<text x="960" y="45" text-anchor="end" fill="#b0c6d2">SYNTHETIC  /  REFERENCE</text>
+</g>
+<path d="M40 67H960" stroke="#385363"/>
+<rect x="40" y="106" width="280" height="140" rx="12" fill="#203747"/>
+<text x="64" y="143" font-size="17" fill="#b6cbd5">Order · 5 days old</text>
+<text x="64" y="185" font-size="30" font-weight="bold">$125 refund</text>
+<text x="64" y="218" font-size="17" fill="#b6cbd5">Eligible purchase</text>
+<path d="M320 176H361Q383 176 383 154V141Q383 120 405 120H453M361 176Q383 176 383 198V212Q383 233 405 233H453" stroke="#89a9b8" stroke-width="2" fill="none"/>
+<circle cx="454" cy="120" r="5" fill="#93e5ca"/><circle cx="454" cy="233" r="5" fill="#ffcb89"/>
+<g font-size="19" fill="#c8dce6"><text x="481" y="127">$150 limit</text><text x="481" y="240">$100 limit</text></g>
+<g fill="none" stroke="#89a9b8" stroke-width="2"><path d="M595 120h63l-6 -6m6 6l-6 6M595 233h63l-6 -6m6 6l-6 6"/></g>
+<rect x="681" y="89" width="279" height="62" rx="9" fill="#193e3d"/>
+<rect x="681" y="202" width="279" height="62" rx="9" fill="#42352c"/>
+<g font-size="21" font-weight="bold" text-anchor="middle"><text x="820" y="127" fill="#93e5ca">Issue refund</text><text x="820" y="240" fill="#ffcb89">Request approval</text></g>
+<path d="M40 282H960" stroke="#385363"/>
+<text x="40" y="318" font-size="18" fill="#c8dce6">Control  ·  At 45 days, the same amount falls outside the 30-day window under both policies.</text>
+</g></svg>
